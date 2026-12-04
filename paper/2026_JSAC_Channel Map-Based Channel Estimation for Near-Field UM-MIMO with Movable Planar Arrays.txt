@@ -2,6 +2,5 @@
   title={Channel Map-Based Channel Estimation for Near-Field {UM-MIMO} with Movable Planar Arrays},
   author={Shuaifei Chen and Cheng-Xiang Wang and Chen Huang and Qianze Yang and Xiping Wu and Yunfei Chen and El-Hadi M. Aggoune},
   journal={IEEE J. Sel. Areas Commun.},
-  year={to appear, 2026},
-  publisher={IEEE}
+  year={early access, 2026. doi: 10.1109/JSAC.2026.3759052.}
 }
